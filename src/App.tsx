@@ -14,18 +14,8 @@ import {
   Share2,
   Sparkles,
   Stars,
-  Sun,
-  Trophy,
-  X,
 } from "lucide-react";
 
-function LTR({ children }: { children: React.ReactNode }) {
-  return (
-    <span dir="ltr" className="ltr-text">
-      {children}
-    </span>
-  );
-}
 
 const experiences = [
   {
